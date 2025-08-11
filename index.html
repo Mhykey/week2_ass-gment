@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Football Player</title>
+</head>
+<body>
+
+    <header>
+        <h1>CRISTIANO RONALDO DOS SANTOS AVEIRO</h1>
+        <nav>
+            <ul>
+                <li><a href="#lists">Career Highlights</a></li>
+                <li><a href="#tables">Stats</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#form">Fan Club Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Lists Section -->
+        <section id="lists">
+            <h2>CHRISTIANO RONALDO'S ACHIEVEMENTS</h2>
+            <article>
+                <h3>TOP CAREER MOMENTS</h3>
+                <ol>
+                    <li>Winning his first Ballon d'Or in 2008</li>
+                    <li>Scoring a bicycle kick against Juventus in 2018</li>
+                    <li>Becoming the all-time top scorer in men's football</li>
+                </ol>
+            </article>
+            <article>
+                <h3>CLUB HE HAS PLAYED FOR</h3>
+                <ul>
+                    <li>Sporting CP</li>
+                    <li>Manchester United</li>
+                    <li>Real Madrid</li>
+                    <li>Juventus</li>
+                    <li>Al Nassr</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Tables Section -->
+        <section id="tables">
+            <h2>CAREER STATS</h2>
+            <table border="1">
+                <caption>Cristiano Ronaldo's Club Career Stats</caption>
+                <thead>
+                    <tr>
+                        <th>Club</th>
+                        <th>Matches</th>
+                        <th>Goals</th>
+                        <th>Trophies Won</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Manchester United</td>
+                        <td>346</td>
+                        <td>145</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>Real Madrid</td>
+                        <td>438</td>
+                        <td>450</td>
+                        <td>16</td>
+                    </tr>
+                    <tr>
+                        <td>Juventus</td>
+                        <td>134</td>
+                        <td>101</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Al Nassr</td>
+                        <td>60+</td>
+                        <td>50+</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Media Section -->
+        <section id="media">
+            <h2>CRISTIANO RONALDO IN ACTION</h2>
+            <figure>
+                <img src="CR7.jpg" alt="Cristiano Ronaldo" width="300">
+                <figcaption>Cristiano Ronaldo celebrating a goal</figcaption>
+            </figure>
+            <video controls width="300">
+                <source src="CR7.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <audio controls>
+                <source src="CR7.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- Form Section -->
+        <section id="form">
+            <h2>JOIN THE CR7 FAN</h2>
+            <!-- Redirect to #thankyou after submission -->
+            <form action="#thankyou" method="get" autocomplete="on">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="6"><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Fan Details</legend>
+                    <label for="favgoal">Your Favorite Ronaldo Goal:</label>
+                    <input type="text" id="favgoal" name="favgoal" placeholder="Describe the goal" required><br><br>
+
+                    <label for="favclub">Favorite Club Ronaldo Played For:</label>
+                    <select id="favclub" name="favclub" required>
+                        <option value="">--Select--</option>
+                        <option value="sporting">Sporting CP</option>
+                        <option value="manutd">Manchester United</option>
+                        <option value="realmadrid">Real Madrid</option>
+                        <option value="juventus">Juventus</option>
+                        <option value="alnassr">Al Nassr</option>
+                    </select><br><br>
+
+                    <label>Would you like to receive updates?</label>
+                    <input type="checkbox" name="updates" checked><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Login Details</legend>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Choose a username" required pattern="[A-Za-z0-9]{5,}"><br><br>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required minlength="8"><br><br>
+                </fieldset>
+
+                <input type="submit" value="Join Now">
+                <input type="reset" value="Clear">
+            </form>
+        </section>
+
+        <!-- Thank You Section -->
+        <section id="thankyou">
+            <h2>SUIIIIIIII!!!!!😮‍💨😮‍💨🎉 Thank You for Joining!</h2>
+            <p>Welcome to the Cristiano Ronaldo Fan Club! We'll keep you updated with the latest news, stats, and epic goals from CR7.</p>
+            <p><a href="#form">Go Back to Form</a></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cristiano Ronaldo Fan Page. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
